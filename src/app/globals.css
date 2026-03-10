@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom CSS Variables for Muji-inspired design */
+:root {
+  --color-minimal-white: #ffffff;
+  --color-minimal-black: #1a1a1a;
+  --color-minimal-grey-light: #f8f9fa;
+  --color-minimal-grey-medium: #6b7280;
+  --color-minimal-grey-dark: #374151;
+}
+
+/* Base styles */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    font-weight: 300;
+    line-height: 1.6;
+    color: var(--color-minimal-black);
+    background-color: var(--color-minimal-white);
+  }
+}
+
+/* Component styles */
+@layer components {
+  /* Button styles */
+  .btn-primary {
+    @apply px-6 py-3 text-sm font-light text-white bg-gray-900 rounded-lg hover:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-gray-300 focus:ring-offset-2 transition-all duration-200;
+  }
+  
+  .btn-secondary {
+    @apply px-6 py-3 text-sm font-light text-gray-700 bg-gray-100 rounded-lg hover:bg-gray-200 focus:outline-none focus:ring-2 focus:ring-gray-300 focus:ring-offset-2 transition-all duration-200;
+  }
+  
+  /* Input field styles */
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-gray-300 focus:border-transparent transition-all duration-200 bg-white;
+  }
+  
+  /* Color classes */
+  .bg-minimal-white {
+    background-color: var(--color-minimal-white);
+  }
+  
+  .bg-minimal-grey {
+    background-color: var(--color-minimal-grey-light);
+  }
+  
+  .text-minimal-black {
+    color: var(--color-minimal-black);
+  }
+  
+  .text-minimal-grey-medium {
+    color: var(--color-minimal-grey-medium);
+  }
+  
+  .text-minimal-grey-dark {
+    color: var(--color-minimal-grey-dark);
+  }
+  
+  .border-minimal-black {
+    border-color: var(--color-minimal-black);
+  }
+  
+  /* Custom scrollbar */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: var(--color-minimal-grey-light);
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: var(--color-minimal-grey-medium);
+    border-radius: 3px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: var(--color-minimal-grey-dark);
+  }
+}
+
+/* Utility classes */
+@layer utilities {
+  /* Text shadows for better readability */
+  .text-shadow-sm {
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  }
+  
+  /* Subtle animations */
+  .animate-fade-in {
+    animation: fadeIn 0.3s ease-in-out;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  /* Focus states */
+  .focus-ring {
+    @apply focus:outline-none focus:ring-2 focus:ring-gray-300 focus:ring-offset-2;
+  }
+  
+  /* Card hover effects */
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-lg hover:border-gray-200;
+  }
+  
+  /* Smooth transitions */
+  .transition-smooth {
+    @apply transition-all duration-200 ease-in-out;
+  }
+}
