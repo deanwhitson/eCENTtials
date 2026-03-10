@@ -3,6 +3,7 @@ import Footer from '@/components/Footer'
 import { notFound } from 'next/navigation'
 import { getProductById, products } from '@/data/products'
 import { Product } from '@/types'
+import { formatPriceWithSymbol } from '@/lib/currency'
 
 interface ProductPageProps {
   params: {
@@ -23,15 +24,16 @@ export default function ProductPage({ params }: ProductPageProps) {
       <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
           {/* Product Image */}
-          <div className="aspect-square bg-white border border-gray-300 flex flex-col items-center justify-center relative">
-            <div className="w-24 h-24 bg-gray-100 rounded mb-3"></div>
-            <span className="text-sm text-minimal-grey-medium text-center">
-              Plain {product.category.toLowerCase()} product
-            </span>
+          <div className="aspect-square bg-white border border-gray-300 flex items-center justify-center relative">
+            <img 
+              src={product.image} 
+              alt={product.name}
+              className="w-48 h-48 object-contain"
+            />
             <div className="absolute bottom-4 left-4 right-4">
-              <div className="bg-gray-50 border border-gray-200 px-3 py-2 text-center">
-                <span className="text-sm text-gray-500 italic">
-                  Unbranded to save you money.
+              <div className="bg-white/90 backdrop-blur-sm border border-gray-200 px-3 py-2 text-center rounded-md shadow-sm">
+                <span className="text-xs text-gray-600 font-light">
+                  Unbranded to save you money
                 </span>
               </div>
             </div>
@@ -53,7 +55,7 @@ export default function ProductPage({ params }: ProductPageProps) {
             
             {/* Price */}
             <div className="text-3xl font-medium text-minimal-black">
-              ${product.price}
+              {formatPriceWithSymbol(product.price)}
             </div>
             
             {/* Size/Weight */}
@@ -183,7 +185,7 @@ export default function ProductPage({ params }: ProductPageProps) {
                     </p>
                     <div className="flex items-center justify-between pt-2">
                       <span className="text-xl font-medium text-minimal-black">
-                        ${relatedProduct.price}
+                        {formatPriceWithSymbol(relatedProduct.price)}
                       </span>
                       <button className="text-sm text-minimal-black hover:text-minimal-grey-medium transition-colors">
                         View

@@ -1,4 +1,5 @@
 import { Order } from '@/types'
+import { formatPriceWithSymbol } from '@/lib/currency'
 
 interface OrderHistoryProps {
   orders: Order[]
@@ -67,7 +68,7 @@ export default function OrderHistory({ orders }: OrderHistoryProps) {
                 {order.orderStatus}
               </span>
               <p className="text-lg font-medium text-minimal-black mt-2">
-                ${order.totalAmount.toFixed(2)}
+                {formatPriceWithSymbol(order.totalAmount)}
               </p>
             </div>
           </div>
@@ -88,7 +89,7 @@ export default function OrderHistory({ orders }: OrderHistoryProps) {
                     </p>
                   </div>
                   <span className="text-sm font-medium text-minimal-black">
-                    ${(item.price * item.quantity).toFixed(2)}
+                    {formatPriceWithSymbol(item.price * item.quantity)}
                   </span>
                 </div>
               ))}

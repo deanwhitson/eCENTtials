@@ -1,4 +1,5 @@
 import { useCart } from '@/contexts/CartContext'
+import { formatPriceWithSymbol } from '@/lib/currency'
 
 export default function OrderSummary() {
   const { cart } = useCart()
@@ -22,7 +23,7 @@ export default function OrderSummary() {
               </p>
             </div>
             <span className="text-sm font-light text-gray-900">
-              ${(item.price * item.quantity).toFixed(2)}
+              {formatPriceWithSymbol(item.price * item.quantity)}
             </span>
           </div>
         ))}
@@ -35,7 +36,7 @@ export default function OrderSummary() {
             Subtotal ({cart.items.length} items)
           </span>
           <span className="text-sm font-light text-gray-900">
-            ${cart.subtotal.toFixed(2)}
+            {formatPriceWithSymbol(cart.subtotal)}
           </span>
         </div>
         
@@ -44,7 +45,7 @@ export default function OrderSummary() {
             Shipping
           </span>
           <span className="text-sm font-light text-gray-900">
-            ${cart.shipping.toFixed(2)}
+            {formatPriceWithSymbol(cart.shipping)}
           </span>
         </div>
         
@@ -54,7 +55,7 @@ export default function OrderSummary() {
               Total
             </span>
             <span className="text-lg font-light text-gray-900">
-              ${cart.total.toFixed(2)}
+              {formatPriceWithSymbol(cart.total)}
             </span>
           </div>
         </div>

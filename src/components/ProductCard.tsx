@@ -2,6 +2,7 @@
 
 import Link from 'next/link'
 import { useCart } from '@/contexts/CartContext'
+import { formatPriceWithSymbol } from '@/lib/currency'
 
 interface ProductCardProps {
   id: number
@@ -31,12 +32,13 @@ export default function ProductCard({
   return (
     <div className="group">
       <div className="bg-white border border-gray-100 rounded-lg overflow-hidden transition-all duration-300 hover:shadow-lg hover:border-gray-200">
-        {/* Plain, unbranded product image */}
-        <div className="aspect-square bg-gray-50 flex flex-col items-center justify-center relative p-8">
-          <div className="w-20 h-20 bg-gray-200 rounded-lg mb-4 transition-transform duration-300 group-hover:scale-105"></div>
-          <span className="text-xs text-gray-500 text-center font-light">
-            Plain {category.toLowerCase()}
-          </span>
+        {/* Product Image */}
+        <div className="aspect-square bg-gray-50 flex items-center justify-center relative p-6">
+          <img 
+            src={image} 
+            alt={name}
+            className="w-40 h-40 object-contain transition-transform duration-300 group-hover:scale-105"
+          />
           <div className="absolute bottom-4 left-4 right-4">
             <div className="bg-white/90 backdrop-blur-sm border border-gray-200 px-3 py-2 text-center rounded-md shadow-sm">
               <span className="text-xs text-gray-600 font-light">
@@ -68,7 +70,7 @@ export default function ProductCard({
             {/* Price and Add to Cart */}
             <div className="flex items-center justify-between pt-4 border-t border-gray-100">
               <span className="text-xl font-light text-gray-900">
-                ${price}
+                {formatPriceWithSymbol(price)}
               </span>
               
               <button 

@@ -1,0 +1,17 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Dishwashing Liquid Bottle -->
+  <ellipse cx="100" cy="140" rx="35" ry="45" fill="#e6f3ff" stroke="#b3d9ff" stroke-width="2"/>
+  <!-- Bottle neck -->
+  <rect x="90" y="60" width="20" height="30" fill="#e6f3ff" stroke="#b3d9ff" stroke-width="2"/>
+  <!-- Bottle cap -->
+  <rect x="85" y="50" width="30" height="15" rx="3" fill="#4a90e2" stroke="#357abd" stroke-width="1"/>
+  <!-- Label -->
+  <rect x="75" y="100" width="50" height="40" rx="5" fill="#ffffff" stroke="#b3d9ff" stroke-width="1"/>
+  <!-- Soap drops -->
+  <circle cx="85" cy="115" r="3" fill="#4a90e2" opacity="0.6"/>
+  <circle cx="95" cy="120" r="2" fill="#4a90e2" opacity="0.6"/>
+  <circle cx="105" cy="118" r="3" fill="#4a90e2" opacity="0.6"/>
+  <circle cx="115" cy="122" r="2" fill="#4a90e2" opacity="0.6"/>
+  <!-- Shine effect -->
+  <ellipse cx="90" cy="120" rx="15" ry="25" fill="#ffffff" opacity="0.3"/>
+</svg>

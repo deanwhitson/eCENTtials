@@ -1,0 +1,25 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Washing Powder Box -->
+  <rect x="60" y="50" width="80" height="100" fill="#f0f0f0" stroke="#d0d0d0" stroke-width="2"/>
+  <!-- Box top flap -->
+  <polygon points="60,50 100,30 140,50" fill="#e8e8e8" stroke="#d0d0d0" stroke-width="1"/>
+  <!-- Box design -->
+  <rect x="70" y="60" width="60" height="80" fill="#ffffff" stroke="#d0d0d0" stroke-width="1"/>
+  <!-- Powder particles -->
+  <circle cx="85" cy="75" r="2" fill="#b0b0b0"/>
+  <circle cx="95" cy="80" r="2" fill="#b0b0b0"/>
+  <circle cx="105" cy="78" r="2" fill="#b0b0b0"/>
+  <circle cx="115" cy="82" r="2" fill="#b0b0b0"/>
+  <circle cx="90" cy="90" r="2" fill="#b0b0b0"/>
+  <circle cx="100" cy="95" r="2" fill="#b0b0b0"/>
+  <circle cx="110" cy="92" r="2" fill="#b0b0b0"/>
+  <circle cx="87" cy="105" r="2" fill="#b0b0b0"/>
+  <circle cx="97" cy="110" r="2" fill="#b0b0b0"/>
+  <circle cx="107" cy="108" r="2" fill="#b0b0b0"/>
+  <circle cx="117" cy="112" r="2" fill="#b0b0b0"/>
+  <circle cx="92" cy="120" r="2" fill="#b0b0b0"/>
+  <circle cx="102" cy="125" r="2" fill="#b0b0b0"/>
+  <circle cx="112" cy="123" r="2" fill="#b0b0b0"/>
+  <!-- Label -->
+  <rect x="80" y="100" width="40" height="20" fill="#f8f8f8" stroke="#d0d0d0" stroke-width="1"/>
+</svg>

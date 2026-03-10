@@ -1,0 +1,30 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Maize Meal Bag -->
+  <rect x="60" y="50" width="80" height="100" rx="5" fill="#fff8dc" stroke="#daa520" stroke-width="2"/>
+  <!-- Bag top -->
+  <polygon points="60,50 100,30 140,50" fill="#ffe4b5" stroke="#daa520" stroke-width="1"/>
+  <!-- Maize meal powder pattern -->
+  <ellipse cx="80" cy="70" rx="8" ry="4" fill="#ffd700" opacity="0.7"/>
+  <ellipse cx="100" cy="75" rx="8" ry="4" fill="#ffd700" opacity="0.7"/>
+  <ellipse cx="120" cy="70" rx="8" ry="4" fill="#ffd700" opacity="0.7"/>
+  <ellipse cx="85" cy="85" rx="8" ry="4" fill="#ffd700" opacity="0.7"/>
+  <ellipse cx="105" cy="90" rx="8" ry="4" fill="#ffd700" opacity="0.7"/>
+  <ellipse cx="115" cy="85" rx="8" ry="4" fill="#ffd700" opacity="0.7"/>
+  <ellipse cx="90" cy="100" rx="8" ry="4" fill="#ffd700" opacity="0.7"/>
+  <ellipse cx="110" cy="105" rx="8" ry="4" fill="#ffd700" opacity="0.7"/>
+  <ellipse cx="95" cy="115" rx="8" ry="4" fill="#ffd700" opacity="0.7"/>
+  <ellipse cx="105" cy="120" rx="8" ry="4" fill="#ffd700" opacity="0.7"/>
+  <ellipse cx="85" cy="130" rx="8" ry="4" fill="#ffd700" opacity="0.7"/>
+  <ellipse cx="115" cy="125" rx="8" ry="4" fill="#ffd700" opacity="0.7"/>
+  <!-- Maize kernel decoration -->
+  <ellipse cx="90" cy="75" rx="4" ry="6" fill="#ffb347" opacity="0.8"/>
+  <ellipse cx="110" cy="80" rx="4" ry="6" fill="#ffb347" opacity="0.8"/>
+  <ellipse cx="100" cy="95" rx="4" ry="6" fill="#ffb347" opacity="0.8"/>
+  <!-- Label -->
+  <rect x="75" y="80" width="50" height="40" rx="3" fill="#fff5e6" stroke="#daa520" stroke-width="1"/>
+  <text x="100" y="95" text-anchor="middle" font-family="Arial" font-size="10" fill="#8b7355">MAIZE</text>
+  <text x="100" y="108" text-anchor="middle" font-family="Arial" font-size="10" fill="#8b7355">MEAL</text>
+  <!-- 5KG indicator -->
+  <rect x="85" y="140" width="30" height="15" rx="3" fill="#ff6b35" stroke="#e55100" stroke-width="1"/>
+  <text x="100" y="150" text-anchor="middle" font-family="Arial" font-size="10" fill="#ffffff">5KG</text>
+</svg>

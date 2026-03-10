@@ -6,6 +6,7 @@ import { useOrder } from '@/contexts/OrderContext'
 import { useSearchParams } from 'next/navigation'
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
+import { formatPriceWithSymbol } from '@/lib/currency'
 
 export default function ConfirmationPage() {
   const searchParams = useSearchParams()
@@ -126,7 +127,7 @@ export default function ConfirmationPage() {
           <div className="border-t border-gray-200 pt-6 mt-6">
             <div className="flex justify-between items-center">
               <span className="text-lg font-medium text-minimal-black">Total Paid</span>
-              <span className="text-lg font-medium text-minimal-black">${order.total.toFixed(2)}</span>
+              <span className="text-lg font-medium text-minimal-black">{formatPriceWithSymbol(order.total)}</span>
             </div>
           </div>
         </div>

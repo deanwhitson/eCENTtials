@@ -1,0 +1,20 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sugar Bag -->
+  <rect x="60" y="50" width="80" height="100" rx="5" fill="#ffffff" stroke="#d0d0d0" stroke-width="2"/>
+  <!-- Bag top -->
+  <polygon points="60,50 100,30 140,50" fill="#f8f8f8" stroke="#d0d0d0" stroke-width="1"/>
+  <!-- Sugar crystals pattern -->
+  <polygon points="75,70 80,65 85,70 80,75" fill="#f0f0f0" stroke="#e0e0e0" stroke-width="1"/>
+  <polygon points="95,75 100,70 105,75 100,80" fill="#f0f0f0" stroke="#e0e0e0" stroke-width="1"/>
+  <polygon points="115,70 120,65 125,70 120,75" fill="#f0f0f0" stroke="#e0e0e0" stroke-width="1"/>
+  <polygon points="85,85 90,80 95,85 90,90" fill="#f0f0f0" stroke="#e0e0e0" stroke-width="1"/>
+  <polygon points="105,90 110,85 115,90 110,95" fill="#f0f0f0" stroke="#e0e0e0" stroke-width="1"/>
+  <polygon points="75,100 80,95 85,100 80,105" fill="#f0f0f0" stroke="#e0e0e0" stroke-width="1"/>
+  <polygon points="115,95 120,90 125,95 120,100" fill="#f0f0f0" stroke="#e0e0e0" stroke-width="1"/>
+  <polygon points="95,105 100,100 105,105 100,110" fill="#f0f0f0" stroke="#e0e0e0" stroke-width="1"/>
+  <polygon points="85,115 90,110 95,115 90,120" fill="#f0f0f0" stroke="#e0e0e0" stroke-width="1"/>
+  <polygon points="105,120 110,115 115,120 110,125" fill="#f0f0f0" stroke="#e0e0e0" stroke-width="1"/>
+  <!-- Label -->
+  <rect x="75" y="80" width="50" height="40" rx="3" fill="#fafafa" stroke="#d0d0d0" stroke-width="1"/>
+  <text x="100" y="105" text-anchor="middle" font-family="Arial" font-size="12" fill="#808080">SUGAR</text>
+</svg>

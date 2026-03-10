@@ -1,0 +1,25 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Kitchen Sponge -->
+  <rect x="70" y="70" width="60" height="60" rx="5" fill="#ffeb3b" stroke="#f9a825" stroke-width="2"/>
+  <!-- Scrubbing side -->
+  <rect x="70" y="70" width="60" height="30" fill="#ff9800" stroke="#f57c00" stroke-width="1"/>
+  <!-- Scrubbing texture -->
+  <line x1="75" y1="75" x2="125" y2="75" stroke="#e65100" stroke-width="1"/>
+  <line x1="75" y1="80" x2="125" y2="80" stroke="#e65100" stroke-width="1"/>
+  <line x1="75" y1="85" x2="125" y2="85" stroke="#e65100" stroke-width="1"/>
+  <line x1="75" y1="90" x2="125" y2="90" stroke="#e65100" stroke-width="1"/>
+  <line x1="75" y1="95" x2="125" y2="95" stroke="#e65100" stroke-width="1"/>
+  <!-- Soft side texture -->
+  <circle cx="80" cy="100" r="3" fill="#fff59d" opacity="0.6"/>
+  <circle cx="90" cy="105" r="3" fill="#fff59d" opacity="0.6"/>
+  <circle cx="100" cy="100" r="3" fill="#fff59d" opacity="0.6"/>
+  <circle cx="110" cy="105" r="3" fill="#fff59d" opacity="0.6"/>
+  <circle cx="120" cy="100" r="3" fill="#fff59d" opacity="0.6"/>
+  <circle cx="85" cy="115" r="3" fill="#fff59d" opacity="0.6"/>
+  <circle cx="95" cy="120" r="3" fill="#fff59d" opacity="0.6"/>
+  <circle cx="105" cy="115" r="3" fill="#fff59d" opacity="0.6"/>
+  <circle cx="115" cy="120" r="3" fill="#fff59d" opacity="0.6"/>
+  <!-- 3-pack indicator -->
+  <rect x="85" y="140" width="30" height="15" rx="3" fill="#4a90e2" stroke="#357abd" stroke-width="1"/>
+  <text x="100" y="150" text-anchor="middle" font-family="Arial" font-size="10" fill="#ffffff">3PK</text>
+</svg>

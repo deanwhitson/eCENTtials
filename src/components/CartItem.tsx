@@ -1,5 +1,6 @@
 import type { CartItem as CartItemType } from '@/types'
 import { useCart } from '@/contexts/CartContext'
+import { formatPriceWithSymbol } from '@/lib/currency'
 
 interface CartItemProps {
   item: {
@@ -29,8 +30,12 @@ export default function CartItem({ item }: CartItemProps) {
     <div className="bg-white border border-gray-100 rounded-lg p-6 shadow-sm">
       <div className="flex items-start space-x-4">
         {/* Product Image */}
-        <div className="w-20 h-20 bg-gray-50 rounded-lg flex-shrink-0 flex items-center justify-center">
-          <div className="w-12 h-12 bg-gray-200 rounded"></div>
+        <div className="w-24 h-24 bg-gray-50 rounded-lg flex-shrink-0 flex items-center justify-center">
+          <img 
+            src={item.image} 
+            alt={item.name}
+            className="w-16 h-16 object-contain"
+          />
         </div>
         
         {/* Product Details */}
@@ -88,10 +93,10 @@ export default function CartItem({ item }: CartItemProps) {
             {/* Price */}
             <div className="text-right">
               <p className="text-lg font-light text-gray-900">
-                ${(item.price * item.quantity).toFixed(2)}
+                {formatPriceWithSymbol(item.price * item.quantity)}
               </p>
               <p className="text-sm text-gray-500 font-light">
-                ${item.price.toFixed(2)} each
+                {formatPriceWithSymbol(item.price)} each
               </p>
             </div>
           </div>

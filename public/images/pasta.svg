@@ -1,0 +1,22 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Pasta Box -->
+  <rect x="60" y="50" width="80" height="100" rx="5" fill="#f5deb3" stroke="#daa520" stroke-width="2"/>
+  <!-- Box top -->
+  <polygon points="60,50 100,30 140,50" fill="#ffe4b5" stroke="#daa520" stroke-width="1"/>
+  <!-- Pasta strands -->
+  <ellipse cx="85" cy="70" rx="3" ry="15" fill="#fff8dc" stroke="#daa520" stroke-width="1"/>
+  <ellipse cx="95" cy="70" rx="3" ry="15" fill="#fff8dc" stroke="#daa520" stroke-width="1"/>
+  <ellipse cx="105" cy="70" rx="3" ry="15" fill="#fff8dc" stroke="#daa520" stroke-width="1"/>
+  <ellipse cx="115" cy="70" rx="3" ry="15" fill="#fff8dc" stroke="#daa520" stroke-width="1"/>
+  <ellipse cx="85" cy="90" rx="3" ry="15" fill="#fff8dc" stroke="#daa520" stroke-width="1"/>
+  <ellipse cx="95" cy="90" rx="3" ry="15" fill="#fff8dc" stroke="#daa520" stroke-width="1"/>
+  <ellipse cx="105" cy="90" rx="3" ry="15" fill="#fff8dc" stroke="#daa520" stroke-width="1"/>
+  <ellipse cx="115" cy="90" rx="3" ry="15" fill="#fff8dc" stroke="#daa520" stroke-width="1"/>
+  <ellipse cx="85" cy="110" rx="3" ry="15" fill="#fff8dc" stroke="#daa520" stroke-width="1"/>
+  <ellipse cx="95" cy="110" rx="3" ry="15" fill="#fff8dc" stroke="#daa520" stroke-width="1"/>
+  <ellipse cx="105" cy="110" rx="3" ry="15" fill="#fff8dc" stroke="#daa520" stroke-width="1"/>
+  <ellipse cx="115" cy="110" rx="3" ry="15" fill="#fff8dc" stroke="#daa520" stroke-width="1"/>
+  <!-- Label -->
+  <rect x="75" y="80" width="50" height="40" rx="3" fill="#fff8dc" stroke="#daa520" stroke-width="1"/>
+  <text x="100" y="105" text-anchor="middle" font-family="Arial" font-size="10" fill="#8b7355">PASTA</text>
+</svg>

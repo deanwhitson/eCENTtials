@@ -1,6 +1,6 @@
 import { Cart, CartItem, Product } from '@/types/index';
 
-const SHIPPING_COST = 5.99;
+const SHIPPING_COST = 89.99; // ZAR shipping cost
 
 export function calculateCartTotals(items: CartItem[]): Omit<Cart, 'items'> {
   const subtotal = items.reduce((sum, item) => sum + (item.price * item.quantity), 0);
